@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama Causa-Efecto - Grupo 06</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="acta-body bg-light">
+
+    <!-- MINIMAL NAV FOR ISHIKAWA PAGE -->
+    <nav class="navbar solid-nav">
+        <div class="nav-container acta-nav">
+            <a href="index.html#riesgos" class="btn btn-outline back-btn">
+                <i class='bx bx-arrow-back'></i> Volver a Riesgos
+            </a>
+            <div class="logo">Diagrama de <span class="text-primary">Ishikawa</span></div>
+
+            <div class="zoom-controls">
+                <button class="btn btn-icon zoom-out" id="zoom-out" aria-label="Alejar"><i
+                        class='bx bx-minus'></i></button>
+                <span class="zoom-level" id="zoom-level">100%</span>
+                <button class="btn btn-icon zoom-in" id="zoom-in" aria-label="Acercar"><i
+                        class='bx bx-plus'></i></button>
+                <button class="btn btn-icon reset-zoom" id="zoom-reset" aria-label="Restaurar Tamaño"><i
+                        class='bx bx-reset'></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- DOCUMENT VIEWER -->
+    <main class="viewer-area fade-up">
+        <div class="doc-container" id="doc-container">
+            <img src="img/ishikawa.png" alt="Diagrama Causa-Efecto Ishikawa" class="doc-image" id="doc-image">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

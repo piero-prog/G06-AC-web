@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Comandas Digitales - G06</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons for standard icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- STICKY NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bx-restaurant'></i> Grupo06<span class="text-primary">.Tech</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#objetivos" class="nav-link">Objetivos</a></li>
+                    <li><a href="#alcance" class="nav-link">Alcance</a></li>
+                    <li><a href="#funcionalidades" class="nav-link">Funcionalidades</a></li>
+                    <li><a href="#foda" class="nav-link">FODA</a></li>
+                    <li><a href="#riesgos" class="nav-link">Riesgos</a></li>
+                    <li><a href="#equipo" class="nav-link">Equipo</a></li>
+                </ul>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero section">
+        <div class="hero-bg">
+            <div class="gradient-sphere blob-1"></div>
+            <div class="gradient-sphere blob-2"></div>
+        </div>
+        <div class="hero-container container fade-up">
+            <div class="badge">MVP Gastronómico</div>
+            <h1 class="hero-title">Sistema de Comandas <span class="text-primary">Digitales</span></h1>
+            <p class="hero-subtitle">Optimización en tiempo real entre el salón y la cocina. Revoluciona la operativa de
+                tu restaurante con nuestro sistema SaaS.</p>
+            <div class="hero-cta">
+                <a href="acta.html" class="btn btn-primary pulse-btn">
+                    <i class='bx bx-file'></i> Ver Acta del Proyecto
+                </a>
+                <a href="#objetivos" class="btn btn-outline">Explorar Características</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. OBJETIVOS -->
+    <section id="objetivos" class="section bg-light">
+        <div class="container fade-up">
+            <div class="section-header center">
+                <h2 class="section-title">Nuestros <span class="text-primary">Objetivos</span></h2>
+                <p class="section-desc">Diseñando el futuro de la gestión restaurantera</p>
+            </div>
+
+            <div class="general-objective glass-card fade-up">
+                <div class="badge-accent">Objetivo General</div>
+                <p>Desarrollar e implementar un Producto Mínimo Viable (MVP) de un sistema de comandas que automatice y
+                    optimice la comunicación en tiempo real entre el salón y la cocina en restaurantes de servicio
+                    completo.</p>
+            </div>
+
+            <div class="objectives-grid">
+                <!-- Card 1 -->
+                <div class="obj-card fade-up">
+                    <div class="icon-box"><i class='bx bx-data'></i></div>
+                    <h3>Base de Datos Centralizada</h3>
+                    <p>Diseñar una base de datos relacional robusta que soporte la concurrencia de múltiples pedidos sin
+                        ninguna pérdida de información.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="obj-card fade-up delay-1">
+                    <div class="icon-box"><i class='bx bx-mobile-alt'></i></div>
+                    <h3>Interfaz Móvil para Meseros</h3>
+                    <p>Estandarizar la selección de platos y el uso de modificadores reduciendo los errores de
+                        ambigüedad al tomar pedidos en mesa.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="obj-card fade-up delay-2">
+                    <div class="icon-box"><i class='bx bx-restaurant'></i></div>
+                    <h3>Panel Web en Cocina</h3>
+                    <p>Reducir considerablemente los tiempos de traslado de información enviando comandas de forma
+                        instantánea y organizada.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="obj-card fade-up delay-3">
+                    <div class="icon-box"><i class='bx bx-desktop'></i></div>
+                    <h3>Módulo Administrativo</h3>
+                    <p>Gestionar de forma integral y ágil el catálogo del menú y monitorizar el estado interactivo e
+                        inmediato de las mesas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ALCANCE Y LIMITES -->
+    <section id="alcance" class="section">
+        <div class="container fade-up">
+            <div class="section-header center">
+                <h2 class="section-title">Alcance & <span class="text-primary">Límites</span></h2>
+                <p class="section-desc">Transparencia sobre qué abordamos exactamente con el MVP</p>
+            </div>
+
+            <div class="scope-grid">
+                <!-- Alcance (Verde) -->
+                <div class="scope-box scope-included">
+                    <div class="box-header">
+                        <i class='bx bx-check-circle'></i>
+                        <h3>Alcance del Sistema</h3>
+                    </div>
+                    <ul class="clean-list">
+                        <li><i class='bx bx-check text-green'></i> Digitalización del flujo operativo principal de
+                            atención.</li>
+                        <li><i class='bx bx-check text-green'></i> Interfaz rápida para registro de órdenes y
+                            asignación.</li>
+                        <li><i class='bx bx-check text-green'></i> Pantalla de visualización para cocina en tiempo real.
+                        </li>
+                        <li><i class='bx bx-check text-green'></i> Entorno de gestión para mantener el catálogo
+                            estructurado.</li>
+                    </ul>
+                </div>
+                <!-- Límites (Rojo/Gris oscuro) -->
+                <div class="scope-box scope-excluded">
+                    <div class="box-header">
+                        <i class='bx bx-x-circle'></i>
+                        <h3>Límites (Fuera del MPV)</h3>
+                    </div>
+                    <ul class="clean-list">
+                        <li><i class='bx bx-x text-red'></i> Integración con pasarelas de pago o facturación
+                            electrónica.</li>
+                        <li><i class='bx bx-x text-red'></i> Gestión logística integral e inventarios complejos (APU).
+                        </li>
+                        <li><i class='bx bx-x text-red'></i> Integración física completa con hardware POS antiguo.</li>
+                        <li><i class='bx bx-x text-red'></i> Control de nóminas/RRHH del restaurante en esta fase.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FUNCIONALIDADES DEL SISTEMA -->
+    <section id="funcionalidades" class="section bg-light">
+        <div class="container fade-up">
+            <div class="section-header center">
+                <h2 class="section-title">Funcionalidades <span class="text-primary">Core</span></h2>
+                <p class="section-desc">El poder de nuestra solución centrado en 4 pilares fundamentales</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card interactive-hover">
+                    <div class="feat-icon"><i class='bx bx-list-plus'></i></div>
+                    <div class="feat-content">
+                        <h3>Registro de Órdenes</h3>
+                        <p>Interfaz intuitiva y rápida para tomar pedidos, gestionar modificadores, y agilizar la
+                            atención en la primera interacción.</p>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card interactive-hover">
+                    <div class="feat-icon"><i class='bx bx-grid-alt'></i></div>
+                    <div class="feat-content">
+                        <h3>Gestión de Mesas</h3>
+                        <p>Mapa visual del salón. Conoce en tiempo real el estado de cada mesa (libre, ocupada,
+                            comiendo, por pagar).</p>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card interactive-hover">
+                    <div class="feat-icon"><i class='bx bx-restaurant'></i></div>
+                    <div class="feat-content">
+                        <h3>Visualización en Cocina</h3>
+                        <p>Receptor de comandas web, categorizado por estaciones con alertas y temporizadores para
+                            mantener fluidez en el servicio.</p>
+                    </div>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card interactive-hover">
+                    <div class="feat-icon"><i class='bx bx-cog'></i></div>
+                    <div class="feat-content">
+                        <h3>Administración del Menú</h3>
+                        <p>Control centralizado e inmediato sobre categorías, platos, precios y opciones de
+                            modificadores con interfaz SaaS sencilla.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FODA -->
+    <section id="foda" class="section">
+        <div class="container fade-up">
+            <div class="section-header center">
+                <h2 class="section-title">Análisis Estratégico <span class="text-primary">FODA</span></h2>
+                <p class="section-desc">Evaluación del entorno competitivo para nuestro MVP</p>
+            </div>
+
+            <div class="foda-grid">
+                <!-- Fortalezas -->
+                <div class="foda-card box-fortalezas">
+                    <div class="foda-header">Fortalezas <i class='bx bx-trending-up'></i></div>
+                    <ul>
+                        <li>Equipo de desarrollo de 6 integrantes con roles bien definidos y metodologías ágiles.</li>
+                        <li>Enfoque certero en MVP sin sobredimensionar la complejidad inicial.</li>
+                    </ul>
+                </div>
+                <!-- Oportunidades -->
+                <div class="foda-card box-oportunidades">
+                    <div class="foda-header">Oportunidades <i class='bx bx-bulb'></i></div>
+                    <ul>
+                        <li>Altísima demanda de digitalización gastronómica pospandemia.</li>
+                        <li>Futura escalabilidad a un modelo consolidado de Software as a Service (SaaS).</li>
+                    </ul>
+                </div>
+                <!-- Debilidades -->
+                <div class="foda-card box-debilidades">
+                    <div class="foda-header">Debilidades <i class='bx bx-trending-down'></i></div>
+                    <ul>
+                        <li>Limitación estricta de tiempo basada en un cronograma académico estructurado.</li>
+                        <li>Curva de aprendizaje que implica integrar múltiples tecnologías (App + Web).</li>
+                    </ul>
+                </div>
+                <!-- Amenazas -->
+                <div class="foda-card box-amenazas">
+                    <div class="foda-header">Amenazas <i class='bx bx-shield-quarter'></i></div>
+                    <ul>
+                        <li>Existencia actual de competidores robustos que ofrecen opciones "gratuitas" limitadas.</li>
+                        <li>Posibles fallos de concurrencia al desarrollar el servicio en infraestructura universitaria.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5.5. GESTIÓN DE RIESGOS Y CAUSA-EFECTO -->
+    <section id="riesgos" class="section">
+        <div class="container fade-up">
+            <div class="section-header center">
+                <h2 class="section-title">Gestión de Riesgos y Análisis <span class="text-primary">Causa–Efecto</span>
+                </h2>
+                <p class="section-desc">Evaluación de riesgos del proyecto y análisis estructural de causas que impactan
+                    el sistema de comandas digitales</p>
+            </div>
+
+            <!-- Causa-Efecto CTA -->
+            <div class="ishikawa-cta fade-up delay-1">
+                <div class="cta-content">
+                    <div class="cta-icon"><i class='bx bx-sitemap'></i></div>
+                    <div class="cta-text">
+                        <h3>Análisis Causa-Efecto (Ishikawa)</h3>
+                        <p>Explora la representación gráfica de las causas fundamentales que originan los riesgos en el sistema de comandas. Desglosamos cada aspecto para asegurar la viabilidad del MVP.</p>
+                    </div>
+                </div>
+                <a href="ishikawa.html" class="btn btn-primary pulse-btn">
+                    <i class='bx bx-fullscreen'></i> Ver Diagrama Completo
+                </a>
+            </div>
+
+            <!-- Riesgos Grid -->
+            <div class="riesgos-grid">
+                <!-- RIESGOS POSITIVOS -->
+                <div class="riesgo-card riesgo-positivo fade-up">
+                    <div class="icon-box"><i class='bx bx-check-shield'></i></div>
+                    <h3>Automatización del flujo de información</h3>
+                    <p>Optimiza la comunicación salón-cocina, aumentando la eficiencia operativa al eliminar el traslado
+                        físico de papel, lo que reduce drásticamente los tiempos muertos.</p>
+                </div>
+                <div class="riesgo-card riesgo-positivo fade-up delay-1">
+                    <div class="icon-box"><i class='bx bx-time-five'></i></div>
+                    <h3>Reducción de tiempos de atención</h3>
+                    <p>Aumenta la satisfacción del comensal al enviar el pedido a cocina de forma inmediata, lo que
+                        mejora la experiencia del usuario e incrementa la rotación de las mesas.</p>
+                </div>
+                <div class="riesgo-card riesgo-positivo fade-up delay-2">
+                    <div class="icon-box"><i class='bx bx-target-lock'></i></div>
+                    <h3>Mayor control de pedidos (Cero pérdidas)</h3>
+                    <p>Disminuye la pérdida de ingresos por "platos olvidados" o no cobrados al centralizar la
+                        información transaccional desde el momento en que se toma la orden.</p>
+                </div>
+                <div class="riesgo-card riesgo-positivo fade-up delay-3">
+                    <div class="icon-box"><i class='bx bx-data'></i></div>
+                    <h3>Centralización de datos en tiempo real</h3>
+                    <p>Facilita al administrador la toma de decisiones al tener visibilidad inmediata sobre qué platos
+                        se están preparando y qué mesas están ocupadas.</p>
+                </div>
+
+                <!-- RIESGOS NEGATIVOS -->
+                <div class="riesgo-card riesgo-negativo fade-up">
+                    <div class="icon-box"><i class='bx bx-error-circle'></i></div>
+                    <h3>Curva de aprendizaje y problemas de compatibilidad</h3>
+                    <p>Dificultades técnicas al intentar conectar la App de Android Studio con la API web, lo que podría
+                        generar cuellos de botella y ralentizar el desarrollo.</p>
+                </div>
+                <div class="riesgo-card riesgo-negativo fade-up delay-1">
+                    <div class="icon-box"><i class='bx bx-calendar-exclamation'></i></div>
+                    <h3>Desviación del cronograma académico</h3>
+                    <p>Retrasos en la codificación de un módulo (ej. el KDS web) que impidan realizar las pruebas de
+                        integración a tiempo para la entrega final.</p>
+                </div>
+                <div class="riesgo-card riesgo-negativo fade-up delay-2">
+                    <div class="icon-box"><i class='bx bx-wifi-off'></i></div>
+                    <h3>Fallo en la concurrencia de datos</h3>
+                    <p>Errores en la base de datos al recibir pedidos simultáneos de distintas mesas, lo que generaría
+                        inconsistencia de datos y pérdida de comandas.</p>
+                </div>
+                <div class="riesgo-card riesgo-negativo fade-up delay-3">
+                    <div class="icon-box"><i class='bx bx-user-x'></i></div>
+                    <h3>Resistencia al cambio (UX deficiente)</h3>
+                    <p>Si la interfaz de la aplicación móvil es lenta o confusa, el usuario final (mesero simulado)
+                        cometerá más errores que con el método tradicional de papel, invalidando la justificación del
+                        sistema.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. EQUIPO -->
+    <section id="equipo" class="section bg-light">
+        <div class="container fade-up">
+            <div class="section-header center">
+                <h2 class="section-title">Nuestro <span class="text-primary">Equipo</span></h2>
+                <p class="section-desc">Los talentos detrás de la revolución de Grupo 06</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Delgado Evangelista, Piero</h3>
+                    <p>Desarrollador / Arquitecto</p>
+                </div>
+                <!-- Member 2 -->
+                <div class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Gomez Castillo, Alejandro</h3>
+                    <p>Ingeniero Backend</p>
+                </div>
+                <!-- Member 3 -->
+                <div class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Saldivar Huamán, Piero</h3>
+                    <p>Líder Frontend</p>
+                </div>
+                <!-- Member 4 -->
+                <div class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Tahua Castillo, Cristhian</h3>
+                    <p>Gerente de Proyecto</p>
+                </div>
+                <!-- Member 5 -->
+                <div class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Tiburcio Shuan, Leonardo</h3>
+                    <p>Especialista Mobile / QA</p>
+                </div>
+                <!-- Member 6 -->
+                <div class="team-card">
+                    <div class="avatar"><i class='bx bx-user'></i></div>
+                    <h3>Villavicencio Romero, Renzo</h3>
+                    <p>UI/UX & Analista de Datos</p>
+                </div>
+            </div>
+
+            <div class="docente-info">
+                <p>Bajo la dirección del Docente: <strong>Galdós Felipe, José Antonio</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="logo footer-logo">
+                    Grupo06<span class="text-primary">.Tech</span>
+                </a>
+                <p>&copy; 2026 Sistema de Comandas Digitales. Gestión de Proyectos de TI.</p>
+                <div class="socials">
+                    <i class='bx bxl-github'></i>
+                    <i class='bx bxl-linkedin'></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
