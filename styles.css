@@ -861,6 +861,11 @@ a {
     /* We scroll the container internally */
 }
 
+.acta-body .navbar {
+    position: relative; /* Prevent overlapping with the document viewer */
+    z-index: 10;
+}
+
 .acta-nav {
     display: flex;
     align-items: center;
