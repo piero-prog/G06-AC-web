@@ -245,6 +245,14 @@ a {
     transition-delay: 0.3s;
 }
 
+.delay-4 {
+    transition-delay: 0.4s;
+}
+
+.delay-5 {
+    transition-delay: 0.5s;
+}
+
 /* =========================================
    1. HERO SECTION
    ========================================= */
@@ -468,6 +476,12 @@ a {
     border: 1px solid var(--color-border);
     border-radius: 16px;
     padding: 3rem 2.5rem;
+    transition: var(--trans-smooth);
+}
+
+.scope-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px var(--color-shadow);
 }
 
 .scope-included {
@@ -577,6 +591,12 @@ a {
     border-left: 4px solid transparent;
     background-color: var(--color-white);
     box-shadow: 0 4px 15px var(--color-shadow);
+    transition: var(--trans-smooth);
+}
+
+.foda-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px var(--color-shadow);
 }
 
 /* Colors for each category in FODA */
@@ -862,8 +882,21 @@ a {
 }
 
 .acta-body .navbar {
-    position: relative; /* Prevent overlapping with the document viewer */
+    position: relative;
+    /* Prevent overlapping with the document viewer */
     z-index: 10;
+    animation: slideDown 0.6s ease-out forwards;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
 
 .acta-nav {
@@ -1019,7 +1052,7 @@ a {
         gap: 2rem;
         padding: 2rem 1.5rem;
     }
-    
+
     .ishikawa-cta .cta-content {
         flex-direction: column;
     }
